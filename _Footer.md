@@ -1,1 +1,1 @@
-Created and modified By Ahmad El-baba, Noah Curren, Nick Forche, Noah Sedique, 2016 
+Created and modified By Ahmad El-baba, Noah Curren, Nick Forche,and Noah Sedique, 2016 
